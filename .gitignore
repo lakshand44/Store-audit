@@ -1,0 +1,28 @@
+# Python Virtual Environment
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Local Data and Test Images
+**/dataset/
+**/validation_dataset/
+**/test_images/
+
+# Keep the heavy GGUF models ignored, but track the 10MB ONNX/PT models
+*.gguf
+
+# System Files
+.DS_Store
+
+# Frontend Node Modules & Builds
+**/node_modules/
+**/dist/
+**/build/
+**/.gradle/
+**/.bundle/
+**/vendor/bundle/
+**/ios/Pods/
+**/ios/build/
+**/android/app/build/
+*.xcworkspace
